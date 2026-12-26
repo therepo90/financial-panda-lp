@@ -2,6 +2,17 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com), newest first.
 
+## 2026-12-26 – feat: questions and answers for ChatGPT and other search engines
+
+### Added
+
+- Questions and answers about Financial Panda on the Polish and English page, also as data (schema.org) for ChatGPT and other
+  search engines.
+
+### Changed
+
+- The title says what Financial Panda is for.
+
 ## 2026-12-26 – fix: right addresses of the English page and of the .org copy for search engines
 
 ### Fixed
