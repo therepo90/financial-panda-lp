@@ -2,6 +2,12 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com), newest first.
 
+## 2026-12-29 – fix: the English page says that summaries of news are in Polish
+
+### Fixed
+
+- The English page says that the summaries of news are in Polish for now, and its film of a report no longer shows them.
+
 ## 2026-12-29 – feat: version 4.1, films of the app, interactive sections and better SEO
 
 ### Added
