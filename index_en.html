@@ -1,553 +1,281 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-
     <meta charset="utf-8">
-    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-    <meta http-equiv="Pragma" content="no-cache">
-    <meta http-equiv="Expires" content="0">
-    <title>Financial Panda – stock analysis for WSE, NewConnect, NASDAQ and NYSE</title>
-    <base href="/">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!-- SEO Meta Tags -->
-    <meta name="description"
-          content="Financial Panda - tools for financial analysis of PL and USA stocks WSE/NEWCONNECT/NASDAQ/NYSE">
-    <meta name="keywords"
-          content="financial, panda, insiders, transactions, alerts, insiderzy, transakcje, gpw,wse, newconnect, nasdaq,nyse">
+    <title>Stock analysis for US and Polish markets | Financial Panda</title>
+    <base href="/">
+    <meta name="description" content="Company reports, insider transactions, AI-scored news by email and daily stock ideas. NASDAQ, NYSE, Warsaw Stock Exchange and NewConnect. 3 months free.">
     <meta name="author" content="RepoGamesStudio">
-    <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="Financial Panda">
-    <meta property="og:description"
-          content="Financial Panda - tools for financial analysis of PL and USA stocks WSE/NEWCONNECT/NASDAQ/NYSE">
-    <meta property="og:image" content="https://financialpanda.pl/logo1.png">
-    <meta property="og:url" content="https://financialpanda.pl/en/">
-    <meta property="og:type" content="website">
-    <!-- Twitter Meta Tags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Financial Panda">
-    <meta name="twitter:description"
-          content="Financial Panda - tools for financial analysis of PL and USA stocks WSE/NEWCONNECT/NASDAQ/NYSE">
-    <meta name="twitter:image" content="https://financialpanda.pl/logo1.png?id=1">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
+    <meta name="theme-color" content="#3aa935">
     <link rel="canonical" href="https://financialpanda.pl/en/">
-    <link rel="alternate" hreflang="en" href="https://financialpanda.pl/en/"/>
     <link rel="alternate" hreflang="pl" href="https://financialpanda.pl/"/>
+    <link rel="alternate" hreflang="en" href="https://financialpanda.pl/en/"/>
+    <link rel="alternate" hreflang="x-default" href="https://financialpanda.pl/en/"/>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Financial Panda">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="pl_PL">
+    <meta property="og:title" content="Stock analysis for US and Polish markets | Financial Panda">
+    <meta property="og:description" content="Company reports, insider transactions, AI-scored news by email and daily stock ideas. NASDAQ, NYSE, Warsaw Stock Exchange and NewConnect. 3 months free.">
+    <meta property="og:url" content="https://financialpanda.pl/en/">
+    <meta property="og:image" content="https://financialpanda.pl/og-en.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="US and Polish stock analysis in one app">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Stock analysis for US and Polish markets | Financial Panda">
+    <meta name="twitter:description" content="Company reports, insider transactions, AI-scored news by email and daily stock ideas. NASDAQ, NYSE, Warsaw Stock Exchange and NewConnect. 3 months free.">
+    <meta name="twitter:image" content="https://financialpanda.pl/og-en.jpg">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,400">
-
-    <link rel="stylesheet" href="styles.less">
-
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.css">
-    <link rel="stylesheet" href="/assets/css/animate.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap">
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css" integrity="sha384-WskhaSGFgHYWDcbwN70/dfYBj47jz9qbsMId/iRN3ewGhXQFZCSftd1LZCfmhktB" crossorigin="anonymous">
-    <link rel="stylesheet" type="text/css" href="/assets/css/style.css"/>
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.1.0/css/all.css" integrity="sha384-lKuwvrZot6UHsBSfcMvOkWwlCMgc0TaWr+30HWe3a4ltaBwTZhyTEggF5tJv8tbt" crossorigin="anonymous">
-    <!-- Font Google -->
-    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
-
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Financial Panda","url":"https://financialpanda.pl/","logo":"https://financialpanda.pl/logo1.png"}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Financial Panda?","acceptedAnswer":{"@type":"Answer","text":"Financial Panda is a web application for analysing stocks from the Warsaw Stock Exchange, NewConnect, NASDAQ and NYSE. It has short reports about companies, insider transactions, email alerts and an AI reader of financial reports."}},{"@type":"Question","name":"Where can I check insider transactions?","acceptedAnswer":{"@type":"Answer","text":"The transactions of managers are listed on the Insiders page, for companies from the USA and from Poland."}},{"@type":"Question","name":"What is in a report about a company?","acceptedAnswer":{"@type":"Answer","text":"Valuation against the industry (P/E, P/B, P/S), growth of revenue and earnings, cash and debt, a price chart, insider transactions, shareholders and news. The reports are on the list of companies, you read them after signing in."}},{"@type":"Question","name":"How much does it cost?","acceptedAnswer":{"@type":"Answer","text":"The first month of a paid plan is free. Current prices are in the pricing."}},{"@type":"Question","name":"Does Financial Panda tell me what to buy?","acceptedAnswer":{"@type":"Answer","text":"No. It shows data and signals for your own analysis. It is not investment advice."}}]}</script>
+    <link rel="stylesheet" href="styles.less">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="landing.less">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://financialpanda.pl/#organization","name":"Financial Panda","url":"https://financialpanda.pl/","logo":"https://financialpanda.pl/logo1.png","email":"RepoGamesStudio@gmail.com","sameAs":["https://www.youtube.com/@Financial_Panda","https://www.youtube.com/@FinancialPandaEN"]},{"@type":"WebSite","@id":"https://financialpanda.pl/en/#website","url":"https://financialpanda.pl/en/","name":"Financial Panda","inLanguage":"en","publisher":{"@id":"https://financialpanda.pl/#organization"}},{"@type":"WebApplication","name":"Financial Panda","url":"https://app.financialpanda.pl/","applicationCategory":"FinanceApplication","operatingSystem":"Web","inLanguage":["pl","en"],"description":"Company reports, insider transactions, AI-scored news by email and daily stock ideas. NASDAQ, NYSE, Warsaw Stock Exchange and NewConnect. 3 months free.","featureList":["Stock ideas","Company report","Insiders","AI reader"],"publisher":{"@id":"https://financialpanda.pl/#organization"}},{"@type":"VideoObject","name":"A company report in Financial Panda","description":"A tour of a company report: checklist, financials on a chart and the latest news.","thumbnailUrl":"https://financialpanda.pl/media/report-en.jpg","contentUrl":"https://financialpanda.pl/media/report-en.mp4","uploadDate":"2026-12-29T12:00:00+01:00","inLanguage":"en"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Financial Panda?","acceptedAnswer":{"@type":"Answer","text":"Financial Panda is a web application for analyzing stocks from NASDAQ, NYSE, the Warsaw Stock Exchange and NewConnect. It has short company reports, insider transactions, AI-scored news by email, stock ideas and an AI reader of financial reports."}},{"@type":"Question","name":"Does one app cover both US and Polish stocks?","acceptedAnswer":{"@type":"Answer","text":"Yes. Reports, insiders, news and stock ideas work for the USA (NASDAQ, NYSE) and Poland (WSE, NewConnect) in one account."}},{"@type":"Question","name":"Where can I check insider transactions?","acceptedAnswer":{"@type":"Answer","text":"On the Insiders page, for companies from the USA and from Poland. You see the person, the position, the price, the amount and the filing."}},{"@type":"Question","name":"How does stock news by email work?","acceptedAnswer":{"@type":"Answer","text":"You choose companies in your portfolio and we send new items minutes after they are published. Each one has a summary and a score of its impact on the price, from -10 to +10, prepared by AI."}},{"@type":"Question","name":"Where do the stock ideas come from?","acceptedAnswer":{"@type":"Answer","text":"Scanners look for companies with a signal: a trend reversal, a breakout from consolidation or insider purchases. It is a starting point for your own analysis, not a recommendation."}},{"@type":"Question","name":"What is in a report about a company?","acceptedAnswer":{"@type":"Answer","text":"Valuation against the industry (P/E, P/B, P/S), growth of revenue and earnings, cash and debt, a price chart, insider transactions, shareholders and news. The reports are on the list of companies, you read them after signing in."}},{"@type":"Question","name":"How much does it cost?","acceptedAnswer":{"@type":"Answer","text":"The first 3 months are free. Current prices are in the pricing."}},{"@type":"Question","name":"Does Financial Panda tell me what to buy?","acceptedAnswer":{"@type":"Answer","text":"No. It shows data, signals and explanations for your own analysis. It is not investment advice."}}]}]}</script>
 </head>
 
 <body>
-<!-- Navbar -->
-<nav class="navbar navbar-expand-lg">
-    <div class="container"> <a class="navbar-brand navbar-logo" href="#"> <img src="logo1.png" alt="logo" class="logo-1"> </a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"> <span class="fas fa-bars"></span> </button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+<nav class="navbar navbar-expand-lg" aria-label="Menu">
+    <div class="container">
+        <a class="navbar-brand navbar-logo" href="/en/"><img src="/assets/images/logo-nav.webp" alt="Financial Panda" class="logo-1" width="150" height="105"></a>
+        <button class="navbar-toggler" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menu"><span class="burger"></span></button>
+        <div class="collapse navbar-collapse" id="menu">
             <ul class="navbar-nav ml-auto">
-                <li class="nav-item"> <a class="nav-link" href="" data-scroll-nav="0">Home</a> </li>
-                <li class="nav-item"> <a class="nav-link" href="#" data-scroll-nav="1">About</a> </li>
-                <li class="nav-item"> <a class="nav-link" href="#" data-scroll-nav="2">Markets</a> </li>
-                <li class="nav-item"> <a class="nav-link" href="https://app.financialpanda.pl/app/pricing">Pricing</a> </li>
-                <li class="nav-item"> <a class="nav-link" href="https://app.financialpanda.pl/app">Go to app</a> </li>
-                <!--<li class="nav-item"> <a class="nav-link" href="#" data-scroll-nav="6">Contact</a> </li>-->
+                <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                <li class="nav-item"><a class="nav-link" href="#news">News</a></li>
+                <li class="nav-item"><a class="nav-link" href="#insiders">Insiders</a></li>
+                <li class="nav-item"><a class="nav-link" href="#markets">Markets</a></li>
+                <li class="nav-item"><a class="nav-link" href="#questions">Questions</a></li>
+                <li class="nav-item"><a class="nav-link" href="https://app.financialpanda.pl/app/pricing?lang=en">Pricing</a></li>
+                <li class="nav-item"><a class="nav-link" href="https://app.financialpanda.pl/app/candidates?lang=en">Go to app</a></li>
             </ul>
         </div>
     </div>
 </nav>
-<!-- End Navbar -->
-<!-------Banner Start------->
-<section class="banner" data-scroll-index='0'>
-    <div class="banner-overlay">
-        <!--<div class="container">
-            <div class="row">
-                <div class="col-md-8 col-sm-12">
-                    <div class="banner-text">
-                        <h2 class="white">Financial Panda</h2>
-                        <h6 class="white">Set of tools for stocks analysis</h6>
-                        <p class="banner-text white">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur hendrerit neque massa, sit amet tristique ante porta ut. In sodales et justo vel vulputate. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.</p>
-                        <ul>
-                            <li><a href="#"><img src="assets/images/appstore.png" class="wow fadeInUp" data-wow-delay="0.4s"/></a></li>
-                            <li><a href="#"><img src="assets/images/playstore.png" class="wow fadeInUp" data-wow-delay="0.7s"/></a></li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-12"> <img src="assets/images/iphone-screen.png" class="img-fluid wow fadeInUp"/> </div>
-            </div>
-        </div>-->
-    </div>
-    <span class="svg-wave"> <img class="svg-hero" src="assets/images/applight-wave.svg"> </span> </section>
-
-<!-------Banner End------->
-
-<!-------About End------->
-
-<!-------About End------->
-
-<!-------Video Start------->
-<!--<section class="video-section prelative text-center white">
-    <div class="section-padding video-overlay">
-        <div class="container">
-            <h3>Watch Now</h3>
-            <i class="fa fa-play" id="video-icon" aria-hidden="true"></i>
-            <div class="video-popup">
-                <div class="video-src">
-                    <div class="iframe-src">
-                        <iframe src="https://www.youtube.com/embed/Ku52zNnft8k?rel=0&amp;showinfo=0" allowfullscreen></iframe>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>-->
-<!-------Video End------->
-
-<!-------Features Start------->
-<section class="feature section-padding" data-scroll-index='1'>
-    <div class="container">
-        <div class="row">
-            <div class="col-md-12">
-                <div class="sectioner-header text-center">
-                    <h1 class="h1">Financial Panda</h1>
-                    <span class="line"></span>
-                    <h2>Set of tools for stocks analysis for Polish and USA stocks</h2>
-                </div>
-                <div class="section-content text-center">
-                    <div class="row">
-                        <div class="col-md-4 col-sm-12">
-                            <div class="media single-feature wow fadeInUp" data-wow-delay="0.2s">
-                                <div class="media-body text-right media-right-margin">
-                                    <h5>Financial Reports AI Reader</h5>
-                                    <p> Get instant financial report answers & direct report urls. Easy vocabulary in human readable form.</p>
-                                </div>
-                                <div class="media-right icon-border"> <span class="fa fa-bolt" aria-hidden="true"></span> </div>
-                            </div>
-                            <div class="media single-feature wow fadeInUp" data-wow-delay="0.4s">
-                                <div class="media-body text-right media-right-margin">
-                                    <h5>Insider transactions</h5>
-                                    <p>Get detailed insider transactions insights & get buy/sell signals</p>
-                                </div>
-                                <div class="media-right icon-border"> <span class="fa fa-battery-full" aria-hidden="true"></span> </div>
-                            </div>
-                            <div class="media single-feature wow fadeInUp" data-wow-delay="0.6s">
-                                <div class="media-body text-right media-right-margin">
-                                    <h5>Email alerts</h5>
-                                    <p>Get INSTANT news/insiders alerts</p>
-                                </div>
-                                <div class="media-right icon-border"> <span class="fa fa-wifi" aria-hidden="true"></span> </div>
-                            </div>
-                        </div>
-                        <div class="col-md-4 d-none d-md-block d-lg-block">
-                            <div class="feature-mobile"> <img src="assets/images/phone4.png" class="img-fluid wow fadeInUp"/> </div>
-                        </div>
-                        <div class="col-md-4 col-sm-12">
-                            <div class="media single-feature wow fadeInUp" data-wow-delay="0.2s">
-                                <div class="media-left icon-border media-right-margin"> <span class="fa fa-check-double" aria-hidden="true"></span> </div>
-                                <div class="media-body text-left">
-                                    <h5>I Don't Know Which Stocks To Analyze™</h5>
-                                    <p>Get stocks candidates to analyse based on buy signals. Invest at proper time.</p>
-                                </div>
-                            </div>
-                            <div class="media single-feature wow fadeInUp" data-wow-delay="0.4s">
-                                <div class="media-left icon-border media-right-margin"> <span class="fa fa-dollar-sign" aria-hidden="true"></span> </div>
-                                <div class="media-body text-left">
-                                    <h5>I Don't Want To Spend Too Much Time Analysing Stock</h5>
-                                    <p>One-page list of checkpoints and highlights for the company</p>
-                                </div>
-                            </div>
-                            <div class="media single-feature wow fadeInUp" data-wow-delay="0.6s">
-                                <div class="media-left icon-border media-right-margin"> <span class="fa fa-hdd" aria-hidden="true"></span> </div>
-                                <div class="media-body text-left">
-                                    <h5>Translate reports</h5>
-                                    <p>Read abroad reports in your language. No fancy-pants wall-street unreadable jargon.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-------Features End------->
-
-<section class="about section-padding prelative" data-scroll-index='2'>
-    <div class="container">
-        <div class="row">
-            <div class="col-md-12">
-                <div class="sectioner-header text-center">
-                    <h3>Supported markets</h3>
-                    <span class="line"></span>
-                    <!--<p>Sed quis nisi nisi. Proin consectetur porttitor dui sit amet viverra. Fusce sit amet lorem faucibus, vestibulum ante in, pharetra ante.</p>-->
-                </div>
-                <div class="section-content text-center">
-                    <div class="row">
-                        <div class="col-md-3">
-                            <div class="icon-box wow fadeInUp" data-wow-delay="0.2s"> <img src="/gpw.png" alt="GPW" class="exchange-logo"></i>
-                                <!--<h5>WSE</h5>-->
-                                <!--<div class="exchange-item">
-                                    <img src="/nc.png" alt="NEWCONNECT" class="exchange-logo">
-
-                                </div>-->
-                            </div>
-                        </div>
-                        <div class="col-md-3">
-                            <div class="icon-box wow fadeInUp" data-wow-delay="0.4s"> <img src="/nc.png" alt="NEWCONNECT" class="exchange-logo"></i>
-                                <!--<h5>NewConnect</h5>-->
-                                <!--<div class="exchange-item">
-                                    <img src="/nc.png" alt="NEWCONNECT" class="exchange-logo">
-
-                                </div>-->
-                            </div>
-                        </div>
-                        <div class="col-md-3">
-                            <div class="icon-box wow fadeInUp" data-wow-delay="0.6s"> <img src="/nasdaq.png" alt="Nasdaq" class="exchange-logo"></i>
-                                <!--<h5>Nasdaq</h5>-->
-                                <!--<div class="exchange-item">
-                                    <img src="/nc.png" alt="NEWCONNECT" class="exchange-logo">
-
-                                </div>-->
-                            </div>
-                        </div>
-                        <div class="col-md-3">
-                            <div class="icon-box wow fadeInUp" data-wow-delay="0.8s"> <img src="/nyse.png" alt="Nyse" class="exchange-logo"></i>
-                                <!--<h5>Nyse</h5>-->
-                                <!--<div class="exchange-item">
-                                    <img src="/nc.png" alt="NEWCONNECT" class="exchange-logo">
-
-                                </div>-->
-                            </div>
-                        </div>
-                    </div>
-                    <a href="https://app.financialpanda.pl/app/" class="about-btn">Go to app</a> </div>
-
-                <!--<div class="vid-cont">
-                    <video width="100%" controls>
-                        <source src="/public/u27.mp4" type="video/mp4">
-                        Your browser does not support the video tag.
-                    </video>
-                </div>-->
-            </div>
-        </div>
-    </div>
-</section>
-<section class="section-padding faq-plain">
-    <div class="container">
-        <div class="sectioner-header text-center">
-            <h3>Questions and answers</h3>
-            <span class="line"></span>
-        </div>
-        <h5>What is Financial Panda?</h5>
-        <p>Financial Panda is a web application for analysing stocks from the Warsaw Stock Exchange, NewConnect, NASDAQ and NYSE. It has short reports about companies, insider transactions, email alerts and an AI reader of financial reports.</p>
-        <h5>Where can I check insider transactions?</h5>
-        <p>The transactions of managers are listed on the Insiders page, for <a href="https://app.financialpanda.pl/app/insiders?country=USA">companies from the USA</a> and <a href="https://app.financialpanda.pl/app/insiders?country=PL">from Poland</a>.</p>
-        <h5>What is in a report about a company?</h5>
-        <p>Valuation against the industry (P/E, P/B, P/S), growth of revenue and earnings, cash and debt, a price chart, insider transactions, shareholders and news. The reports are on the <a href="https://app.financialpanda.pl/app/companies">list of companies</a>, you read them after signing in.</p>
-        <h5>How much does it cost?</h5>
-        <p>The first month of a paid plan is free. Current prices are in the <a href="https://app.financialpanda.pl/app/pricing">pricing</a>.</p>
-        <h5>Does Financial Panda tell me what to buy?</h5>
-        <p>No. It shows data and signals for your own analysis. It is not investment advice.</p>
-    </div>
-</section>
-
-
-<!-------Team Start------->
-<!--<section class="team section-padding" data-scroll-index='3'>
-    <div class="container">
-        <div class="row">
-            <div class="col-md-12">
-                <div class="sectioner-header text-center">
-                    <h3>Our Team</h3>
-                    <span class="line"></span>
-                    <p>Sed quis nisi nisi. Proin consectetur porttitor dui sit amet viverra. Fusce sit amet lorem faucibus, vestibulum ante in, pharetra ante.</p>
-                </div>
-                <div class="section-content text-center">
-                    <div class="row">
-                        <div class="col-md-4">
-                            <div class="team-detail wow bounce" data-wow-delay="0.2s"> <img src="assets/images/user1.jpg" class="img-fluid"/>
-                                <h4>Nitu Singh</h4>
-                                <p>Marketing Specialist</p>
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="team-detail wow bounce" data-wow-delay="0.4s"> <img src="assets/images/user2.jpg" class="img-fluid"/>
-                                <h4>Yogesh Singh</h4>
-                                <p>CEO & Founder</p>
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="team-detail wow bounce" data-wow-delay="0.6s"> <img src="assets/images/user3.jpg" class="img-fluid"/>
-                                <h4>Nisha Sharma</h4>
-                                <p>Web Developer</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>-->
-
-<!-------Team End------->
-
-<!-------Testimonial Start------->
-<!--<section class="testimonial section-padding" data-scroll-index='4'>
-    <div class="container">
-        <div class="row">
-            <div class="col-md-12">
-                <div class="sectioner-header text-center white">
-                    <h3>Testimonials</h3>
-                    <span class="line"></span>
-                    <p class="white">Sed quis nisi nisi. Proin consectetur porttitor dui sit amet viverra. Fusce sit amet lorem faucibus, vestibulum ante in, pharetra ante.</p>
-                </div>
-
-                <div class="section-content">
-                    <div class="row">
-                        <div class="offset-md-2 col-md-8 col-sm-12">
-                            <div class="slider">
-                                <div class="slider-item">
-                                    <div class="test-img"><img src="assets/images/user1.jpg" alt="Placeholder" width="157" height="157"></div>
-                                    <div class="test-text"><span class="title"><span>John Michal</span> Digital Designer</span> Consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam eratvo lutpat.</div>
-                                </div>
-                                <div class="slider-item">
-                                    <div class="test-img"><img src="assets/images/user3.jpg" alt="Placeholder" width="157" height="157"></div>
-                                    <div class="test-text"><span class="title"><span>Steve Smith</span> App User</span> Euismod tincidunt ut laoreet dolore magna aliquam eratvo lutpat. Ut wisi enim ad minim veniam, quis nostrud v</div>
-                                </div>
-                                <div class="slider-item">
-                                    <div class="test-img"><img src="assets/images/user3.jpg" alt="Placeholder" width="157" height="157"></div>
-                                    <div class="test-text"><span class="title"><span>Gordon Shaw</span> Blogger</span> Consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam eratvo lutpat. Ut wisi enim ad minim veniam, quis nostrud v</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>-->
-
-<!-------Testimonial End------->
-
-<!-------FAQ Start------->
-<!--<section class="faq section-padding prelative" data-scroll-index='5'>
-    <div class="container">
-        <div class="row">
-            <div class="col-md-12">
-                <div class="sectioner-header text-center">
-                    <h3>Frequently Asked Questions</h3>
-                    <span class="line"></span>
-                    <p>Sed quis nisi nisi. Proin consectetur porttitor dui sit amet viverra. Fusce sit amet lorem faucibus, vestibulum ante in, pharetra ante.</p>
-                </div>
-                <div class="section-content">
-                    <div class="row">
-                        <div class="col-md-6 faq-content wow fadeInUp" data-wow-delay="0.2s">
-                            <h4>Nam tellus felis, dignissim quis dui ?</h4>
-                            <p>Suspendisse fermentum placerat enim, at pellentesque augue. Nullam elit est, ultricies et tellus ac, euismod placerat orci. Donec commodo.</p>
-                        </div>
-                        <div class="col-md-6 faq-content wow fadeInUp" data-wow-delay="0.2s">
-                            <h4>Mauris scelerisque, dui non faucibus vulputate ?</h4>
-                            <p>Sed tempus in neque ac rhoncus. Phasellus vehicula, erat tempor malesuada egestas, mauris tellus malesuada erat, at vestibulum nulla ex et lectus. Nullam elit est, ultricies et tellus ac, euismod placerat orci.</p>
-                        </div>
-                        <div class="col-md-6 faq-content wow fadeInUp" data-wow-delay="0.4s">
-                            <h4>Nullam elit est, ultricies et tellus ac ?</h4>
-                            <p>Ut vestibulum euismod aliquet. Quisque nec malesuada nibh. Vivamus euismod nunc eu leo faucibus, vel elementum justo posuere. In sed varius nisi. Curabitur id porta ipsum, et vestibulum dui.</p>
-                        </div>
-                        <div class="col-md-6 faq-content wow fadeInUp" data-wow-delay="0.4s">
-                            <h4>Suspendisse fermentum placerat enim, at pellentesque augue elit est ?</h4>
-                            <p>Vivamus euismod nunc eu leo faucibus, vel elementum justo posuere. In sed varius nisi.</p>
-                        </div>
-                        <div class="col-md-6 faq-content wow fadeInUp" data-wow-delay="0.6s">
-                            <h4>Ut vestibulum euismod aliquet. Quisque nec malesuada nibh ?</h4>
-                            <p>Suspendisse fermentum placerat enim, at pellentesque augue. Nullam elit est, ultricies et tellus ac, euismod placerat orci. Donec commodo dapibus congue.</p>
-                        </div>
-                        <div class="col-md-6 faq-content wow fadeInUp" data-wow-delay="0.6s">
-                            <h4>Donec commodo dapibus congue ?</h4>
-                            <p>Nullam elit est, ultricies et tellus ac, euismod placerat orci fermentum placerat enim, at pellentesque augue. Nullam elit est, ultricies et tellus ac, euismod placerat orci. Donec commodo dapibus congue.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>-->
-
-<!-------FAQ End------->
-
-<!-------Contact Start------->
-<!--<section class="contact section-padding" data-scroll-index='6'>
-    <div class="container">
-        <div class="row">
-            <div class="col-md-12">
-                <div class="sectioner-header text-center">
-                    <h3>Contact us</h3>
-                    <span class="line"></span>
-                    <p>Sed quis nisi nisi. Proin consectetur porttitor dui sit amet viverra. Fusce sit amet lorem faucibus, vestibulum ante in, pharetra ante.</p>
-                </div>
-                <div class="section-content">
-                    <div class="row">
-                        <div class="col-sm-12 col-md-12 col-lg-8">
-                            <form id="contact_form" action="">
-                                <div class="row">
-                                    <div class="col">
-                                        <input type="text" id="your_name" class="form-input w-100" name="full-name" placeholder="Full Name" required>
-                                    </div>
-                                    <div class="col">
-                                        <input type="email" id="email" class="form-input w-100" name="email" placeholder="Email" required>
-                                    </div>
-                                </div>
-                                <input type="text" id="subject" class="form-input w-100" name="subject" placeholder="Subject">
-                                <textarea class="form-input w-100" id="message" placeholder="Message" name="message"></textarea>
-                                <button class="btn-grad w-100 text-uppercase" type="submit" name="button">submit</button>
-                            </form>
-                        </div>
-                        <div class="col-sm-12 col-md-12 col-lg-4">
-                            <div class="contact-info white">
-                                <div class="contact-item media"> <i class="fa fa-map-marker-alt media-left media-right-margin"></i>
-                                    <div class="media-body">
-                                        <p class="text-uppercase">Address</p>
-                                        <p class="text-uppercase">New Delhi, India</p>
-                                    </div>
-                                </div>
-                                <div class="contact-item media"> <i class="fa fa-mobile media-left media-right-margin"></i>
-                                    <div class="media-body">
-                                        <p class="text-uppercase">Phone</p>
-                                        <p class="text-uppercase"><a class="text-white" href="tel:+15173977100">009900990099</a> </p>
-                                    </div>
-                                </div>
-                                <div class="contact-item media"> <i class="fa fa-envelope media-left media-right-margin"></i>
-                                    <div class="media-body">
-                                        <p class="text-uppercase">E-mail</p>
-                                        <p class="text-uppercase"><a class="text-white" href="mailto:abcdefg@gmail.com">yogeshsingh.now@gmail.com</a> </p>
-                                    </div>
-                                </div>
-                                <div class="contact-item media"> <i class="fa fa-clock media-left media-right-margin"></i>
-                                    <div class="media-body">
-                                        <p class="text-uppercase">Working Hours</p>
-                                        <p class="text-uppercase">Mon-Fri 9.00 AM to 5.00PM.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>-->
-
-<!-------Contact End------->
-
-<!-------Download End------->
-<!--<section class="download section-padding">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-12">
-                <div class="sectioner-header text-center white">
-                    <h3>Download Our App</h3>
-                    <span class="line"></span>
-                    <p class="white">Sed quis nisi nisi. Proin consectetur porttitor dui sit amet viverra. Fusce sit amet lorem faucibus, vestibulum ante in, pharetra ante.</p>
-                </div>
-            </div>
-            <div class="col-md-12">
-                <div class="section-content text-center">
-                    <ul>
-                        <li><a href="#"><img src="assets/images/appstore.png" class="wow fadeInUp" data-wow-delay="0.4s"/></a></li>
-                        <li><a href="#"><img src="assets/images/playstore.png" class="wow fadeInUp" data-wow-delay="0.7s"/></a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>-->
-
-<!-------Download End------->
-
-
-<footer  class="footer">
-    <style>
-        .my-apps-container { display: inline; position: relative; }
-        .my-apps-link { text-decoration: underline; color:  #1890ff; text-decoration: none; cursor: pointer; background: none; border: none; font: inherit; padding: 0; }
-        .my-apps-dropdown { display: none; position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); background: #333; border-radius: 6px; padding: 10px 14px; margin-bottom: 8px; min-width: 500px; z-index: 100; }
-        .my-apps-dropdown.show { display: block; }
-        .my-apps-dropdown-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid #aaa; }
-        .my-apps-dropdown-title { color: white; font-weight: bold; font-size: 14px; margin: 0; }
-        .my-apps-close { background: none; border: none; color: white; font-size: 18px; cursor: pointer; padding: 0; line-height: 1; }
-        .my-apps-close:hover { color: #ddd; }
-        .my-apps-dropdown a { display: block; color: white; text-decoration: underline; padding: 4px 0; word-break: break-all; }
-        .my-apps-dropdown a:hover { color: #ddd; }
-        @media (max-width: 768px) {
-            .my-apps-dropdown { min-width: unset; position: fixed; top: 0; left: 0; right: 0; bottom: 0; transform: none; margin: 0; border-radius: 0; padding: 20px; min-width: unset; width: 100%; height: 100%; box-sizing: border-box; overflow-y: auto; }
-            .my-apps-dropdown-header { margin-bottom: 15px; padding-bottom: 10px; }
-            .my-apps-dropdown-title { font-size: 18px; }
-            .my-apps-close { font-size: 28px; }
-            .my-apps-dropdown a { padding: 10px 0; font-size: 16px; }
-        }
-    </style>
-
-    <div style="position:relative;">
-        <p ><span >© 2026 Financial Panda. </span>
-            |  <span><a href="https://app.financialpanda.pl/app/terms">Terms and Conditions & Privacy</a></span>
-            | <span class="my-apps-container">
-            <span class="my-apps-link" onclick="document.getElementById('myAppsDropdown').classList.toggle('show')">My other apps</span>
-        </span>
-            | <span ><a href="https://therepo90.github.io">RepoGamesStudio</a></span> | <span
-            >Kontakt: RepoGamesStudio@gmail.com</span> | <span
-            >v2.0</span></p>
-        <div class="my-apps-dropdown" id="myAppsDropdown">
-            <div class="my-apps-dropdown-header">
-                <span class="my-apps-dropdown-title">My other apps</span>
-                <button class="my-apps-close" onclick="document.getElementById('myAppsDropdown').classList.remove('show')">&times;</button>
-            </div>
-            <a href="https://teidepermit.eu" target="_blank">https://teidepermit.eu</a>
-            <a href="https://financialpanda.org" target="_blank">https://financialpanda.org</a>
-            <a href="https://translatesubtitles.org" target="_blank">https://translatesubtitles.org</a>
-            <a href="https://sellyoursaas.idontknowhatimdoing.com" target="_blank">https://sellyoursaas.idontknowhatimdoing.com</a>
-            <a href="https://restapitools.com/" target="_blank">https://restapitools.com</a>
-            <a href="https://deletesocialmedia.idontknowhatimdoing.com/" target="_blank">https://deletesocialmedia.idontknowhatimdoing.com</a>
-            <a href="https://zwierzakszukadomu.pl" target="_blank">https://zwierzakszukadomu.pl</a>
-        </div>
-    </div>
-
-    <div  class="disclaimer">
-        <p ><strong >Trading
-            Warning:</strong> Trading is risky, and you may lose some or all of your invested capital. The
-            content published on the portal is for informational and educational purposes only.</p>
-        <p >They do not constitute any kind of financial advice or
-            investment recommendation. The financialpanda.pl takes no responsibility for data accuracy and
-            completeness as it relies on third party providers. The financialpanda.pl portal does not assume
-            any responsibility for investment decisions made on the basis of reading the content contained
-            therein.</p>
-    </div>
-</footer>
-
 <div class="language-flags">
-    <a href="/pl" class="language-flag">
-        PL
-    </a>
-    <a href="/en" class="language-flag">
-        EN
-    </a>
+    <a href="/" class="language-flag" hreflang="pl" lang="pl"><svg class="flag" viewBox="0 0 60 40" role="img" aria-label="Polski"><path fill="#fff" d="M0 0h60v20H0z"/><path fill="#dc143c" d="M0 20h60v20H0z"/></svg> PL</a>
+    <a href="/en/" class="language-flag" hreflang="en" lang="en" aria-current="true"><svg class="flag" viewBox="0 0 60 40" role="img" aria-label="English"><path fill="#fff" d="M0 0h60v40H0z"/><path stroke="#b22234" stroke-width="3.08" d="M0 1.54h60M0 7.7h60M0 13.86h60M0 20h60M0 26.2h60M0 32.3h60M0 38.5h60"/><path fill="#3c3b6e" d="M0 0h26v21.5H0z"/><g fill="#fff" transform="translate(0 -1.5) scale(1 .95)"><circle cx="3" cy="4" r="1.1"/><circle cx="8" cy="4" r="1.1"/><circle cx="13" cy="4" r="1.1"/><circle cx="18" cy="4" r="1.1"/><circle cx="23" cy="4" r="1.1"/><circle cx="3" cy="10" r="1.1"/><circle cx="8" cy="10" r="1.1"/><circle cx="13" cy="10" r="1.1"/><circle cx="18" cy="10" r="1.1"/><circle cx="23" cy="10" r="1.1"/><circle cx="3" cy="16" r="1.1"/><circle cx="8" cy="16" r="1.1"/><circle cx="13" cy="16" r="1.1"/><circle cx="18" cy="16" r="1.1"/><circle cx="23" cy="16" r="1.1"/><circle cx="3" cy="22" r="1.1"/><circle cx="8" cy="22" r="1.1"/><circle cx="13" cy="22" r="1.1"/><circle cx="18" cy="22" r="1.1"/><circle cx="23" cy="22" r="1.1"/></g></svg> EN</a>
 </div>
 
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js" integrity="sha384-smHYKdLADwkXOn1EmN1qk/HfnUcbVRZyYmZ4qpPea6sjB/pTJ0euyQp0Mk8ck+5T" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.min.js"></script>
-<!-- scrollIt js -->
-<script src="/assets/js/scrollIt.min.js"></script>
-<!--<script src="/assets/js/wow.min.js"></script>-->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js" integrity="sha512-Eak/29OTpb36LLo2r47IpVzPBLXnAMPAVypbSZiZ4Qkf8p/7S/XRG5xp7OKWPPYfJT6metI+IORkR5G8F900+g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<main>
+<section class="banner hero">
+    <div class="container prelative">
+        <div class="row align-items-center">
+            <div class="col-lg-5 hero-text white">
+                <div class="hero-flags"><svg class="flag" viewBox="0 0 60 40" role="img" aria-label="Flag of the USA"><path fill="#fff" d="M0 0h60v40H0z"/><path stroke="#b22234" stroke-width="3.08" d="M0 1.54h60M0 7.7h60M0 13.86h60M0 20h60M0 26.2h60M0 32.3h60M0 38.5h60"/><path fill="#3c3b6e" d="M0 0h26v21.5H0z"/><g fill="#fff" transform="translate(0 -1.5) scale(1 .95)"><circle cx="3" cy="4" r="1.1"/><circle cx="8" cy="4" r="1.1"/><circle cx="13" cy="4" r="1.1"/><circle cx="18" cy="4" r="1.1"/><circle cx="23" cy="4" r="1.1"/><circle cx="3" cy="10" r="1.1"/><circle cx="8" cy="10" r="1.1"/><circle cx="13" cy="10" r="1.1"/><circle cx="18" cy="10" r="1.1"/><circle cx="23" cy="10" r="1.1"/><circle cx="3" cy="16" r="1.1"/><circle cx="8" cy="16" r="1.1"/><circle cx="13" cy="16" r="1.1"/><circle cx="18" cy="16" r="1.1"/><circle cx="23" cy="16" r="1.1"/><circle cx="3" cy="22" r="1.1"/><circle cx="8" cy="22" r="1.1"/><circle cx="13" cy="22" r="1.1"/><circle cx="18" cy="22" r="1.1"/><circle cx="23" cy="22" r="1.1"/></g></svg><span aria-hidden="true">+</span><svg class="flag" viewBox="0 0 60 40" role="img" aria-label="Flag of Poland"><path fill="#fff" d="M0 0h60v20H0z"/><path fill="#dc143c" d="M0 20h60v20H0z"/></svg></div>
+                <h1><span class="nowrap">US and Polish</span> stock analysis in one app</h1>
+                <p>The Panda reads the news and the filings, watches insiders and brings you companies worth a look. You save hours of searching and focus on the decision.</p>
+                <div class="hero-cta"><a class="btn-light-panda" href="https://app.financialpanda.pl/app/pricing?lang=en">Start: 3 months free</a><a class="btn-ghost" href="#features">See how it works</a></div>
+            </div>
+            <div class="col-lg-7 hero-screen">
+                <div class="tilt"><figure class="screen"><div class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="screen-body"><img src="/assets/images/app/report-en.webp" width="1284" height="752" alt="Report on NVIDIA in Financial Panda: price chart, industry and price changes" fetchpriority="high"><video data-src="/media/report-en.mp4" muted loop playsinline preload="none" width="1284" height="752" aria-hidden="true" tabindex="-1"></video><button type="button" class="screen-toggle" aria-label="Pause or play the video"></button></div></figure>
+                    <div class="chip chip-1"><b>+9</b><span>Important news, already in your inbox</span></div>
+                    <div class="chip chip-2"><b>✓</b><span>The CEO is buying the company’s shares</span></div>
+                    <div class="chip chip-3"><b>3 min</b><span>and you know how the company is doing</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <span class="svg-wave"><img class="svg-hero" src="/assets/images/applight-wave.svg" alt=""></span>
+</section>
+
+<section class="stats"><div class="container"><ul>
+    <li class="reveal"><b><span data-count="4">4</span></b><span>stock exchanges in one place</span></li>
+    <li class="reveal"><b><span data-count="6500">6500</span></b><span>companies with access to reports</span></li>
+    <li class="reveal"><b><span data-count="3">3</span> min</b><span>to read a report</span></li>
+    <li class="reveal"><b><span data-count="10">10</span> min</b><span>at most before news is sent</span></li>
+</ul></div></section>
+
+<section class="section-padding" id="features">
+    <div class="container">
+        <div class="sectioner-header text-center reveal"><h2 class="section-title">See the app in action</h2><span class="line"></span><p>Click to see what the Panda does for you</p></div>
+        <div class="tour" data-tabs>
+            <div class="tabs" role="tablist" aria-label="See the app in action">
+                <button type="button" role="tab" id="tab-candidates" aria-controls="panel-candidates" aria-selected="true">Stock ideas</button>
+                <button type="button" role="tab" id="tab-report" aria-controls="panel-report" aria-selected="false" tabindex="-1">Company report</button>
+                <button type="button" role="tab" id="tab-insiders" aria-controls="panel-insiders" aria-selected="false" tabindex="-1">Insiders</button>
+                <button type="button" role="tab" id="tab-reader" aria-controls="panel-reader" aria-selected="false" tabindex="-1">AI reader</button>
+            </div>
+            <article class="panel row align-items-center" role="tabpanel" id="panel-candidates" aria-labelledby="tab-candidates">
+                <div class="col-lg-4">
+                    <h3>Not sure which stocks to analyze?</h3>
+                    <p>Every day the Panda scans the market and shows companies where something is happening. You always see why a company is on the list.</p>
+                    <ul class="ticks"><li>a trend reversal after a long decline (turnaround)</li><li>a breakout from consolidation</li><li>insider purchases</li><li>chart, industry and price change right on the list</li></ul>
+                    <a class="about-btn" href="https://app.financialpanda.pl/app/candidates?lang=en">See stock ideas</a>
+                </div>
+                <div class="col-lg-8"><figure class="screen"><div class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="screen-body"><img src="/assets/images/app/candidates-en.webp" width="1284" height="752" alt="List of stock ideas from NYSE, NASDAQ and the Warsaw Stock Exchange with charts" loading="lazy"><video data-src="/media/candidates-en.mp4" muted loop playsinline preload="none" width="1284" height="752" aria-hidden="true" tabindex="-1"></video><button type="button" class="screen-toggle" aria-label="Pause or play the video"></button></div></figure></div>
+            </article>
+            <article class="panel row align-items-center" role="tabpanel" id="panel-report" aria-labelledby="tab-report">
+                <div class="col-lg-4">
+                    <h3>The whole company on one page</h3>
+                    <p>Instead of hours in spreadsheets: one page with a checklist, charts and a comparison with the industry.</p>
+                    <ul class="ticks"><li>valuation against the industry: P/E, P/S, P/B and PEG</li><li>revenue, earnings, cash and debt on charts</li><li>a question mark next to every item explains what it means</li><li>shareholders, dividends and the latest news</li></ul>
+                    <a class="about-btn" href="https://app.financialpanda.pl/app/companies?lang=en">Companies with reports</a>
+                </div>
+                <div class="col-lg-8"><figure class="screen"><div class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="screen-body"><img src="/assets/images/app/report-en.webp" width="1284" height="752" alt="Report on NVIDIA in Financial Panda: industry, price changes and a price chart" loading="lazy"><video data-src="/media/report-en.mp4" muted loop playsinline preload="none" width="1284" height="752" aria-hidden="true" tabindex="-1"></video><button type="button" class="screen-toggle" aria-label="Pause or play the video"></button></div></figure></div>
+            </article>
+            <article class="panel row align-items-center" role="tabpanel" id="panel-insiders" aria-labelledby="tab-insiders">
+                <div class="col-lg-4">
+                    <h3>Exactly who bought and for how much</h3>
+                    <p>CEO, director or major shareholder: you see the person, the position, the price, the amount and the filing.</p>
+                    <ul class="ticks"><li>multiple buys filter</li><li>big buys filter</li><li>transactions on the price chart</li><li>the USA and Poland</li></ul>
+                    <a class="about-btn" href="https://app.financialpanda.pl/app/insiders?country=USA&amp;lang=en">Insider transactions</a>
+                </div>
+                <div class="col-lg-8"><figure class="screen"><div class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="screen-body"><img src="/assets/images/app/insiders-en.webp" width="1284" height="752" alt="Insider transactions of US companies with the multiple buys filter" loading="lazy"><video data-src="/media/insiders-en.mp4" muted loop playsinline preload="none" width="1284" height="752" aria-hidden="true" tabindex="-1"></video><button type="button" class="screen-toggle" aria-label="Pause or play the video"></button></div></figure></div>
+            </article>
+            <article class="panel row align-items-center" role="tabpanel" id="panel-reader" aria-labelledby="tab-reader">
+                <div class="col-lg-4">
+                    <h3>The annual report, read for you</h3>
+                    <p>Pick a company. The Panda finds its latest annual and quarterly report and pulls out what matters.</p>
+                    <ul class="ticks"><li>direct links to 10-K, 10-Q and 8-K filings</li><li>a summary in English or Polish</li><li>plain language instead of jargon</li><li>you can paste your own link to a report</li></ul>
+                    <a class="about-btn" href="https://app.financialpanda.pl/app/report-short?lang=en">Open the reader</a>
+                </div>
+                <div class="col-lg-8"><figure class="screen"><div class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="screen-body"><img src="/assets/images/app/reader-en.webp" width="1284" height="752" alt="AI financial report reader with links to NVIDIA filings" loading="lazy"><video data-src="/media/reader-en.mp4" muted loop playsinline preload="none" width="1284" height="752" aria-hidden="true" tabindex="-1"></video><button type="button" class="screen-toggle" aria-label="Pause or play the video"></button></div></figure></div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding soft" id="news">
+    <div class="container">
+        <div class="sectioner-header text-center reveal"><h2 class="section-title">News that somebody has already read</h2><span class="line"></span><p>Every item gets a short summary and a score of its impact on the price, from −10 to +10</p></div>
+        <div class="row align-items-start gap-top">
+            <div class="col-lg-6 reveal">
+                <p class="big">Important news reaches your inbox minutes after it is published, from US and Polish sources. You choose the companies we write about.</p>
+                <p class="big">A push notification is gone after one tap. An email waits. Come back in the evening, search by company and see the whole history.</p>
+                <div class="versus"><div class="bad"><h3>Push notifications</h3><ul><li>gone before you have read them</li><li>a headline without context</li><li>hard to find again</li></ul></div><div class="good"><h3>Email from the Panda</h3><ul><li>stays in your inbox until you have time</li><li>summary and score right in the message</li><li>news from last month is easy to find</li></ul></div></div>
+            </div>
+            <div class="col-lg-6 reveal">
+                <div class="inbox" data-inbox>
+                    <div class="inbox-head"><strong>Your inbox</strong></div>
+                    <label for="score">Show news with a score of at least <output id="score-value" for="score">±0</output></label>
+                    <input type="range" id="score" min="0" max="10" value="0" step="1">
+                    <ul>
+                        <li data-score="9"><b class="score up">+9</b><div><strong>Alpha Corp</strong> <time>08:14</time><p>A contract worth 60% of yearly revenue. Deliveries start next quarter.</p></div></li>
+                        <li data-score="8"><b class="score down">−8</b><div><strong>Beta Inc</strong> <time>09:02</time><p>The board files for restructuring. Risk of heavy share dilution.</p></div></li>
+                        <li data-score="6"><b class="score up">+6</b><div><strong>Gamma Ltd</strong> <time>10:37</time><p>Operating income up 34% year over year, above expectations.</p></div></li>
+                        <li data-score="3"><b class="score up">+3</b><div><strong>Delta Group</strong> <time>12:20</time><p>A new store in Czechia. Little effect on this year’s results.</p></div></li>
+                        <li data-score="0"><b class="score ">0</b><div><strong>Epsilon SA</strong> <time>13:45</time><p>The date of the next report has changed. A formality.</p></div></li>
+                    </ul>
+                    <p class="inbox-none" hidden>Silence at this score. The Panda does not bother you with trifles.</p>
+                    <small>Example: companies and news are made up.</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding" id="insiders">
+    <div class="container">
+        <div class="sectioner-header text-center reveal"><h2 class="section-title">Insiders without the noise</h2><span class="line"></span><p>You know exactly who bought. Irrelevant trades are filtered out</p></div>
+        <div class="row align-items-center gap-top">
+            <div class="col-lg-5 reveal"><p class="big">Insiders sell for many reasons, but they usually buy for one: they believe the price will go up. That is why buy signals skip small purchases, and the chart does not mark options, off-market trades or shares bought far below the market price.</p><a class="about-btn" href="https://app.financialpanda.pl/app/insiders?country=USA&amp;lang=en">See real transactions</a></div>
+            <div class="col-lg-7 reveal">
+                <div class="trades" data-trades>
+                    <label class="switch"><input type="checkbox"><i aria-hidden="true"></i><span>Filter out irrelevant trades</span></label>
+                    <ul>
+                        <li class="keep"><div><strong>Chief Executive Officer</strong><span>open market purchase</span></div><b>$420,000</b></li>
+                        <li class="noise"><div><strong>Director</strong><span>open market purchase</span></div><b>$3,100</b><em>small amount</em></li>
+                        <li class="keep"><div><strong>Chief Financial Officer</strong><span>open market purchase</span></div><b>$180,000</b></li>
+                        <li class="noise"><div><strong>VP Sales</strong><span>option exercise</span></div><b>$95,000</b><em>incentive plan</em></li>
+                        <li class="keep"><div><strong>Three executives</strong><span>purchases within two weeks</span></div><b>$640,000</b></li>
+                    </ul>
+                    <small>Example: these trades are made up.</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding soft" id="grumpy">
+    <div class="container">
+        <div class="sectioner-header text-center reveal"><h2 class="section-title">The Grumpy Panda speaks its mind</h2><span class="line"></span><p>In-depth reports and verdicts on selected companies</p></div>
+        <div class="row align-items-center gap-top">
+            <div class="col-lg-8 order-lg-2 reveal" data-tabs>
+                <div class="tabs small" role="tablist" aria-label="The Grumpy Panda speaks its mind"><button type="button" role="tab" id="tab-grumpy" aria-controls="panel-grumpy" aria-selected="true">Report</button><button type="button" role="tab" id="tab-verdict" aria-controls="panel-verdict" aria-selected="false" tabindex="-1">Verdict</button></div>
+                <div class="panel" role="tabpanel" id="panel-grumpy" aria-labelledby="tab-grumpy"><figure class="screen"><div class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="screen-body"><img src="/assets/images/app/grumpy-en.webp" width="1284" height="752" alt="In-depth report on Uber: chart, checklist, debt and cash" loading="lazy"><video data-src="/media/grumpy-en.mp4" muted loop playsinline preload="none" width="1284" height="752" aria-hidden="true" tabindex="-1"></video><button type="button" class="screen-toggle" aria-label="Pause or play the video"></button></div></figure></div>
+                <div class="panel" role="tabpanel" id="panel-verdict" aria-labelledby="tab-verdict"><figure class="screen"><div class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="screen-body"><img src="/assets/images/app/verdict-en.webp" width="1284" height="752" alt="Grumpy Panda Verdict on Uber: chances, arguments for and against" loading="lazy"><video data-src="/media/verdict-en.mp4" muted loop playsinline preload="none" width="1284" height="752" aria-hidden="true" tabindex="-1"></video><button type="button" class="screen-toggle" aria-label="Pause or play the video"></button></div></figure></div>
+            </div>
+            <div class="col-lg-4 order-lg-1 reveal"><p class="big">The Grumpy Panda is not impressed by headlines. It takes a company apart: what can lift its value, where the weak points are and what the market may not see yet.</p><p class="big">Then it gives a verdict, with arguments for and against.</p><p><a class="more" href="https://grumpy.financialpanda.pl/public/full-report/USA-UBER-2026-12-28-7c9ae36f-en.html">Read a sample report →</a></p><p><a class="more" href="https://grumpy.financialpanda.pl/public/full-report/USA-UBER-2026-12-28-7c9ae36f-en-verdict.html">Read a sample verdict →</a></p></div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding" id="glossary">
+    <div class="container">
+        <div class="sectioner-header text-center reveal"><h2 class="section-title">Understand what you see</h2><span class="line"></span><p>Every figure in the app is explained in plain language. Click a term</p></div>
+        <div class="glossary gap-top reveal">
+            <details name="glossary" open><summary>P/E</summary><div><h3>Price to earnings</h3><p>How many years of current earnings you pay for the company. P/E alone says little, so the Panda compares it with the industry median.</p></div></details>
+            <details name="glossary"><summary>PEG</summary><div><h3>P/E divided by earnings growth</h3><p>Shows whether you overpay for fast growth. Under 1 usually means that the price lags behind the growth.</p></div></details>
+            <details name="glossary"><summary>Insider</summary><div><h3>A person inside the company</h3><p>A CEO, another executive, a director or a major shareholder. They have to report their trades publicly.</p></div></details>
+            <details name="glossary"><summary>Turnaround</summary><div><h3>A company getting out of trouble</h3><p>After a long decline the price and the results start to recover. A big chance and a big risk.</p></div></details>
+            <details name="glossary"><summary>Consolidation</summary><div><h3>The price stands still</h3><p>The price moves in a narrow range for a long time. A breakout often attracts new buyers.</p></div></details>
+            <details name="glossary"><summary>Free float</summary><div><h3>Shares anybody can trade</h3><p>The part of the shares that can really be bought on the exchange, without the stakes of major shareholders.</p></div></details>
+            <details name="glossary"><summary>Free cash flow</summary><div><h3>The cash that is left</h3><p>Cash from operations minus investments. It pays off debt, pays dividends and buys back shares.</p></div></details>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding soft" id="markets">
+    <div class="container">
+        <div class="sectioner-header text-center reveal"><h2 class="section-title">America and Poland together</h2><span class="line"></span><p>One account, one view, two markets. No more jumping between websites</p></div>
+        <div class="row gap-top">
+            <div class="col-lg-6 reveal"><div class="market"><svg class="flag" viewBox="0 0 60 40" role="img" aria-label="Flag of the USA"><path fill="#fff" d="M0 0h60v40H0z"/><path stroke="#b22234" stroke-width="3.08" d="M0 1.54h60M0 7.7h60M0 13.86h60M0 20h60M0 26.2h60M0 32.3h60M0 38.5h60"/><path fill="#3c3b6e" d="M0 0h26v21.5H0z"/><g fill="#fff" transform="translate(0 -1.5) scale(1 .95)"><circle cx="3" cy="4" r="1.1"/><circle cx="8" cy="4" r="1.1"/><circle cx="13" cy="4" r="1.1"/><circle cx="18" cy="4" r="1.1"/><circle cx="23" cy="4" r="1.1"/><circle cx="3" cy="10" r="1.1"/><circle cx="8" cy="10" r="1.1"/><circle cx="13" cy="10" r="1.1"/><circle cx="18" cy="10" r="1.1"/><circle cx="23" cy="10" r="1.1"/><circle cx="3" cy="16" r="1.1"/><circle cx="8" cy="16" r="1.1"/><circle cx="13" cy="16" r="1.1"/><circle cx="18" cy="16" r="1.1"/><circle cx="23" cy="16" r="1.1"/><circle cx="3" cy="22" r="1.1"/><circle cx="8" cy="22" r="1.1"/><circle cx="13" cy="22" r="1.1"/><circle cx="18" cy="22" r="1.1"/><circle cx="23" cy="22" r="1.1"/></g></svg><h3>NASDAQ and NYSE</h3><p>10-K, 10-Q and 8-K filings, insider trades reported to the SEC and news with a summary.</p><div class="exchange-container"><img src="/nasdaq.png" alt="NASDAQ" class="exchange-logo" width="150" height="60" loading="lazy"><img src="/nyse.png" alt="NYSE" class="exchange-logo" width="150" height="60" loading="lazy"></div><a class="more" href="https://app.financialpanda.pl/app/insiders?country=USA&amp;lang=en">US insiders →</a></div></div>
+            <div class="col-lg-6 reveal"><div class="market"><svg class="flag" viewBox="0 0 60 40" role="img" aria-label="Flag of Poland"><path fill="#fff" d="M0 0h60v20H0z"/><path fill="#dc143c" d="M0 20h60v20H0z"/></svg><h3>Warsaw Stock Exchange and NewConnect</h3><p>Company announcements, news, insider transactions and periodic reports of Polish companies, in English.</p><div class="exchange-container"><img src="/gpw.png" alt="Warsaw Stock Exchange (GPW)" class="exchange-logo" width="150" height="60" loading="lazy"><img src="/nc.png" alt="NewConnect" class="exchange-logo" width="150" height="60" loading="lazy"></div><a class="more" href="https://app.financialpanda.pl/app/insiders?country=PL&amp;lang=en">Polish insiders →</a></div></div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 reveal"><div class="promo yt"><svg viewBox="0 0 28 20" width="70" height="50" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#f00"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg><h2>Learn with the Panda</h2><p>On our YouTube channel we take US stocks apart and explain how to read results, ratios and insider moves.</p><a class="about-btn" href="https://www.youtube.com/@FinancialPandaEN">Financial Panda in English</a></div></div>
+            <div class="col-lg-6 reveal"><div class="promo"><img src="/assets/images/logo-nav.webp" alt="" width="100" height="70" loading="lazy"><h2>Try it free for 3 months</h2><p>You need a card to start, and you can cancel the subscription in your account settings.</p><a class="about-btn" href="https://app.financialpanda.pl/app/pricing?lang=en">See pricing</a></div></div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding soft" id="questions">
+    <div class="container">
+        <div class="sectioner-header text-center reveal"><h2 class="section-title">Questions and answers</h2><span class="line"></span></div>
+        <div class="faq-list gap-top">
+            <details open><summary><h3>What is Financial Panda?</h3></summary><p>Financial Panda is a web application for analyzing stocks from NASDAQ, NYSE, the Warsaw Stock Exchange and NewConnect. It has short company reports, insider transactions, AI-scored news by email, stock ideas and an AI reader of financial reports.</p></details>
+            <details><summary><h3>Does one app cover both US and Polish stocks?</h3></summary><p>Yes. Reports, insiders, news and stock ideas work for the USA (NASDAQ, NYSE) and Poland (WSE, NewConnect) in one account.</p></details>
+            <details><summary><h3>Where can I check insider transactions?</h3></summary><p>On the Insiders page, for <a href="https://app.financialpanda.pl/app/insiders?country=USA&amp;lang=en">companies from the USA</a> and <a href="https://app.financialpanda.pl/app/insiders?country=PL&amp;lang=en">from Poland</a>. You see the person, the position, the price, the amount and the filing.</p></details>
+            <details><summary><h3>How does stock news by email work?</h3></summary><p>You choose companies in your portfolio and we send new items minutes after they are published. Each one has a summary and a score of its impact on the price, from -10 to +10, prepared by AI.</p></details>
+            <details><summary><h3>Where do the stock ideas come from?</h3></summary><p>Scanners look for companies with a signal: a trend reversal, a breakout from consolidation or insider purchases. It is a starting point for your own analysis, not a recommendation.</p></details>
+            <details><summary><h3>What is in a report about a company?</h3></summary><p>Valuation against the industry (P/E, P/B, P/S), growth of revenue and earnings, cash and debt, a price chart, insider transactions, shareholders and news. The reports are on the <a href="https://app.financialpanda.pl/app/companies?lang=en">list of companies</a>, you read them after signing in.</p></details>
+            <details><summary><h3>How much does it cost?</h3></summary><p>The first 3 months are free. Current prices are in the <a href="https://app.financialpanda.pl/app/pricing?lang=en">pricing</a>.</p></details>
+            <details><summary><h3>Does Financial Panda tell me what to buy?</h3></summary><p>No. It shows data, signals and explanations for your own analysis. It is not investment advice.</p></details>
+        </div>
+    </div>
+</section>
+
+<section class="banner final text-center white"><div class="container prelative reveal"><h2>Let the Panda do the dirty work</h2><p>Create an account and check your first company in 3 minutes.</p><a class="btn-light-panda" href="https://app.financialpanda.pl/app/pricing?lang=en">Start: 3 months free</a></div></section>
+</main>
+
+<footer class="footer">
+    <div class="my-apps">
+        <p>© 2026 Financial Panda | <a href="https://app.financialpanda.pl/app/terms?lang=en">Terms and Conditions &amp; Privacy</a> | <button type="button" class="my-apps-link" aria-expanded="false" aria-controls="myAppsDropdown">My other apps</button> | <a href="https://therepo90.github.io">RepoGamesStudio</a> | <a href="https://www.youtube.com/@FinancialPandaEN">YouTube</a> | Contact: <a href="mailto:RepoGamesStudio@gmail.com">RepoGamesStudio@gmail.com</a> | v4.1</p>
+        <div class="my-apps-dropdown" id="myAppsDropdown" hidden>
+            <div class="my-apps-dropdown-header"><strong>My other apps</strong><button type="button" class="my-apps-close" aria-label="Close">&times;</button></div>
+            <a href="https://teidepermit.eu" target="_blank" rel="noopener">https://teidepermit.eu</a>
+            <a href="https://translatesubtitles.org" target="_blank" rel="noopener">https://translatesubtitles.org</a>
+            <a href="https://sellyoursaas.idontknowhatimdoing.com" target="_blank" rel="noopener">https://sellyoursaas.idontknowhatimdoing.com</a>
+            <a href="https://restapitools.com" target="_blank" rel="noopener">https://restapitools.com</a>
+            <a href="https://deletesocialmedia.idontknowhatimdoing.com" target="_blank" rel="noopener">https://deletesocialmedia.idontknowhatimdoing.com</a>
+            <a href="https://zwierzakszukadomu.pl" target="_blank" rel="noopener">https://zwierzakszukadomu.pl</a>
+        </div>
+    </div>
+    <div class="disclaimer"><p><strong>Trading Warning:</strong> Trading is risky, and you may lose some or all of your invested capital. The content published on the portal is for informational and educational purposes only.</p>
+    <p>They do not constitute any kind of financial advice or investment recommendation. The financialpanda.pl takes no responsibility for data accuracy and completeness as it relies on third party providers. The financialpanda.pl portal does not assume any responsibility for investment decisions made on the basis of reading the content contained therein.</p></div>
+</footer>
 <script src="scripts.js" defer></script>
 </body>
 </html>
