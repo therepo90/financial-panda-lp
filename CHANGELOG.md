@@ -2,6 +2,12 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com), newest first.
 
+## 2026-12-29 – feat: financialpanda.org opens in English
+
+### Changed
+
+- financialpanda.org opens in English, because the English films lead there. Its Polish page is at `/pl/`.
+
 ## 2026-12-29 – fix: the English page says that summaries of news are in Polish
 
 ### Fixed
